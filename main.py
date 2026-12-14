@@ -1,1 +1,13 @@
-print("Hello World")
+"""工具第一级主菜单"""
+from menu import SQL_menu
+
+def main():
+    print("1.SQL注入")
+
+    i = input("请输入序号:")
+    match i:
+        case "1":
+            SQL_menu()
+
+if __name__ == "__main__":
+    main()

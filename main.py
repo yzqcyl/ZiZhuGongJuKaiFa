@@ -1,2 +1,1 @@
-654321
-123456
+print("Hello World")

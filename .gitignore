@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- 虚拟环境 ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- 测试 / 覆盖率 ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- PyCharm / JetBrains ---
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/misc.xml
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/dictionaries/
+.idea/tasks.xml
+*.iws
+*.iml.bak
+
+# --- 环境变量 / 密钥（切勿提交） ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# --- 系统 / 编辑器 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+
+# --- 日志 / 临时 ---
+*.log
+logs/
+tmp/
+.cache/

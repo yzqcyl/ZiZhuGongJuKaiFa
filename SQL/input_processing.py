@@ -11,6 +11,7 @@ def SQL_point_replace(request, sql):
 def match_check(m, sql):
     if "awa" in m:
         return SQL_point_replace(m, sql)
+    return
 
 def input_process(request, sql):
     #创建解析器

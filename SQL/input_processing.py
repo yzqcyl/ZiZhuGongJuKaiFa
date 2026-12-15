@@ -11,7 +11,7 @@ def SQL_point_replace(request, sql):
 def match_check(m, sql):
     if "awa" in m:
         return SQL_point_replace(m, sql)
-    return
+    return m
 
 def input_process(request, sql):
     #创建解析器
@@ -48,8 +48,8 @@ def input_process(request, sql):
 
     #拼接url
     url = "http://" + headers["host"] + target
-    headers.pop("host")
-    headers.pop("content-length")
+    headers.pop("host", None)
+    headers.pop("content-length", None)
 
     resp = requests.request(method, url, headers=headers, data = body, timeout = 10)
     return resp

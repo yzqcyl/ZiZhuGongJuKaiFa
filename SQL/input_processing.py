@@ -53,3 +53,11 @@ def input_process(request, sql):
 
     resp = requests.request(method, url, headers=headers, data = body, timeout = 10)
     return resp
+
+def send(request_full, sql):
+    """替换awa为闭合语句，并发送请求"""
+    try:
+        return input_process(request_full, sql)
+    except Exception as e:
+        print(f"[-] 请求异常:{e}")
+        return None
